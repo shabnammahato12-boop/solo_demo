@@ -1,4 +1,4 @@
-Restaurant Rating Prediction Model
+# Restaurant Rating Prediction Model
 A machine learning project built in Google Colab that predicts restaurant ratings based on key features.
 Notebook:-
 Task1_PreadictingRestaurantRating.ipynb
